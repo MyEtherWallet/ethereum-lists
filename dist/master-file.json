@@ -54176,6 +54176,17 @@
   },
   {
     "network": "bsc",
+    "symbol": "VRIA",
+    "name": "Vestria",
+    "decimals": 18,
+    "contract_address": "0x2AbE412185365e04BA3998C894Fc616Ee58E8b89",
+    "icon": "https://raw.githubusercontent.com/MyEtherWallet/ethereum-lists/master/src/icons/VRIA-0x2AbE412185365e04BA3998C894Fc616Ee58E8b89-bsc.png",
+    "icon_png": "https://raw.githubusercontent.com/MyEtherWallet/ethereum-lists/master/src/icons/VRIA-0x2AbE412185365e04BA3998C894Fc616Ee58E8b89-bsc.png",
+    "link": "https://raw.githubusercontent.com/MyEtherWallet/ethereum-lists/master/src/tokens/bsc/0x2AbE412185365e04BA3998C894Fc616Ee58E8b89.json",
+    "website": "https://vestrionis.io/"
+  },
+  {
+    "network": "bsc",
     "symbol": "VS",
     "name": "Vision Metaverse",
     "decimals": 6,
